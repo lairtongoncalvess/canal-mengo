@@ -3,6 +3,18 @@
     "51:suspended": {
       "id": 51,
       "name": "Alex Sandro"
+    },
+    "50:injured": {
+      "id": 50,
+      "name": "Léo Pereira"
+    },
+    "57:injured": {
+      "id": 57,
+      "name": "Bruno Henrique"
+    },
+    "59:injured": {
+      "id": 59,
+      "name": "Gonzalo Plata"
     }
   },
   "finals": [
